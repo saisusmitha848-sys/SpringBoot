@@ -1,0 +1,8 @@
+db = student_db
+table = students 
+
+attributes :
+id
+name
+department
+age
