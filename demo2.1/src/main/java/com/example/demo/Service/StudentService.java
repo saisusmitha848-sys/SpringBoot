@@ -1,5 +1,7 @@
 package com.example.demo.Service;
 
+import java.util.List;
+
 import org.springframework.stereotype.Service;
 
 import com.example.demo.DAO.StudentDAO;
@@ -17,5 +19,21 @@ public class StudentService {
     public StudentEntity addStudent(StudentEntity student) {
         return dao.saveStudent(student);
     }
+
+    public List<StudentEntity> getAllStudents(){
+      return dao.getAllStudents();
+   }
+
+   public StudentEntity getStudByid(int id){
+        return dao.getStudentById(id);
+   }
+
+   public void delstudybyid(int id){
+    dao.deleteStudent(id);
+   }
+
+   public StudentEntity updateStud(int id, StudentEntity student){
+       return dao.updateStudent(id , student);
+   }
     
 }
