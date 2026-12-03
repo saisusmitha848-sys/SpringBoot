@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>🎓 EduManage</h2>
+
+        <ul>
+            <li class="active">🏠 Dashboard</li>
+            <li>👨‍🎓 Students</li>
+            <li>📊 Reports</li>
+            <li>⚙ Settings</li>
+        </ul>
+
+        <div class="sidebar-bottom">
+            Student Portal <br>
+            <span>Management System</span>
+        </div>
+    </div>
+
+    <div class="main">
+
+        <header>
+            <div>
+                <h1>Student Dashboard</h1>
+                <p>Welcome back! Manage your student records.</p>
+            </div>
+
+            <div class="profile">
+                <span>👤 Admin</span>
+            </div>
+        </header>
+
+        <div class="welcome">
+            <div>
+                <h2>Welcome to EduManage! 👋</h2>
+                <p>Manage and monitor all your student information in one place.</p>
+            </div>
+            <div class="welcome-icon">🎓</div>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Students</h3>
+                <h1 id="total">0</h1>
+                <p>Registered students</p>
+            </div>
+
+            <div class="card">
+                <h3>Departments</h3>
+                <h1 id="departments">0</h1>
+                <p>Available departments</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Age</h3>
+                <h1 id="average">0</h1>
+                <p>Student age average</p>
+            </div>
+        </div>
+
+        <div class="student-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Student Details</h2>
+                    <p>View all registered students</p>
+                </div>
+
+                <button onclick="getStudents()">↻ Refresh Students</button>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="search"
+                    placeholder="🔍 Search by name or department..."
+                    oninput="searchStudents()">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>STUDENT NAME</th>
+                            <th>DEPARTMENT</th>
+                            <th>AGE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                        <tr>
+                            <td colspan="4">Click Refresh Students to load data</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="message"></p>
+
+        </div>
+
+        <footer>
+            © 2026 EduManage | Student Management System
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
